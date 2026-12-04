@@ -1,8 +1,8 @@
 NINEROUTER_BASE_URL=http://aiagent-vps:20128/v1
-NINEROUTER_A_KEY=sk-2f8d92bb603e859b-czzjbu-d4e17836
+NINEROUTER_API_KEY=sk-2f8d92bb603e859b-czzjbu-d4e17836
 
-HERMES_BASE_URL=http://aiagent-vps.tail6209d6.ts.net/8642/v1
-HERMES_A_KEY=hermes-agent-dev-key-2026
+HERMES_BASE_URL=http://aiagent-vps.tail6209d6.ts.net:8642/v1
+HERMES_API_KEY=hermes-agent-dev-key-2026
 
 PGHOST='ep-floral-cloud-biiw3n16-pooler.c-5.ap-southeast-1.aws.neon.tech'
 PGDATABASE='neondb'
